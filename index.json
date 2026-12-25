@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-25T22:57:35Z",
+  "updated": "2026-12-25T23:00:46Z",
   "mods": [
     {
       "id": "Cheats",
@@ -367,10 +367,20 @@
         "multiplayer",
         "randomizer"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.1/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.1/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.2/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.2/banner.png",
       "screenshots": [],
       "versions": [
+        {
+          "version": "2.0.2",
+          "api": "14.3",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.2/Randomizer-2.0.2.tfmod",
+          "sha256": "dbb30105c11cd14023fe15aa7b1597edde31a4ab598f9f656b2dfa76b0d673e2",
+          "size": 1526132,
+          "date": "2026-12-25",
+          "changes": "2.0.2 (beta): the starting places are right again.\n\n- The mountain is offered as a starting place only once you have helped the old man home, with or without the mirror.\n\nNew in 2.0.1: seeds start properly on every version of the game. A game file made before it with a European, French, German, Canadian or Japanese game is best started again.\n\nNew in 2.0: the randomizers of alttpr.com and Archipelago, both in Triforge."
+        },
         {
           "version": "2.0.1",
           "api": "14.3",
