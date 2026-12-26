@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-26T01:32:04Z",
+  "updated": "2026-12-26T16:33:44Z",
   "mods": [
     {
       "id": "Cheats",
@@ -91,16 +91,35 @@
       "name": "Item Map and Checklist",
       "author": "Ficus117",
       "owner": "Ficus117",
-      "description": "Marks on the world map the heart pieces, heart containers, items and upgrades you can reach now, and ticks them off in a checklist.",
+      "description": "Shows on the world map the hearts, items and upgrades you can reach now, and keeps a checklist of all 78.\n\nON THE MAP\n- Marks in both worlds for what you can get with what Link has. A mark leaves once you have the thing, and new ones appear as your items open the way.\n- A small key at the corner counts what is in reach.\n- What you cannot reach yet stays hidden, so nothing is given away. You can show it in grey if you want the help.\n\nIN THE CHECKLIST (T, or a click of the left stick)\n- 24 heart pieces, 11 heart containers, 29 items and 14 upgrades, each with its place, and a tip for many of them.\n- Show locked items to see what each one still needs. Hide collected items to see only what is left.\n\nA card also tells you when something new comes in reach. Each kind of mark, the cards and the keys can be changed in Options > Mods.\n\nGOOD TO KNOW\n- For the original game. With the Randomizer, use its own tracker: this mod only knows the original places.\n- \"In reach\" follows the usual route without glitches. It does not check that you have the bombs or rupees a place asks for.\n- It only reads your game file and never changes your progress.",
+      "website": "https://github.com/Ficus117/LTTPItemChecklist",
       "license": "MIT",
       "tags": [
         "checklist",
+        "hearts",
+        "items",
         "map",
         "tracker"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.0/icon.png",
-      "screenshots": [],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-4.png"
+      ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "api": "14.4",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/ItemMapChecklist-1.1.1.tfmod",
+          "sha256": "3b3cce569edd57aca36dd6c686d0d2c65c864c76cc7025d6e4e5f02f974a6225",
+          "size": 7271301,
+          "date": "2026-12-26",
+          "changes": "1.1.1: for Triforge 1.0.4 (needed): Move the HUD no longer takes the map's marks off their places; the key to the marks can be moved on its own.\n1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
+        },
         {
           "version": "1.1.0",
           "api": "14.3",
@@ -118,15 +137,34 @@
       "name": "Keep the Shovel",
       "author": "Ficus117",
       "owner": "Ficus117",
-      "description": "The flute no longer takes the shovel away: once you have the flute, the shovel is an item of its own in the item menu. As on the Game Boy Advance, it also digs up and down and now and then finds rupees and hearts; you choose how often. Works in games already started.",
+      "description": "Keep both the shovel and the flute: the flute no longer takes the shovel's place.\n\n- Once you have the flute, the shovel is an item of its own, on the second page of the item menu (go right past the last item). With the Enhanced inventory mod, it is in the ring.\n- Dig up and down too, not only to the sides.\n- Holes now and then hold a rupee or a heart. You choose how often in Options > Mods, from 1 hole in 8 (at first) to every hole.\n- Works in a game already started: if you have the flute, the shovel comes back at once.\n\nGOOD TO KNOW\n- The digging game keeps its own prizes.\n- With shuffled items, you have the shovel only if you really found it.\n- Digging up and down and finding things in holes are inspired by the Game Boy Advance version. The odds are this mod's own.",
+      "website": "https://github.com/Ficus117/Triforge-KeepTheShovel",
       "license": "MIT",
       "tags": [
         "comfort",
-        "items"
+        "flute",
+        "items",
+        "shovel"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.0/icon.png",
-      "screenshots": [],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.1/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.1/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.1/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.1/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.1/screenshot-4.png"
+      ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "api": "14.3",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.1/KeepTheShovel-1.1.1.tfmod",
+          "sha256": "9e57d92327fc51612012e19c6dec6146d0c3fbdb06b7fe69921fa52b23801065",
+          "size": 225495,
+          "date": "2026-12-26",
+          "changes": "1.1.1: a new page in the catalogue, with pictures; the mod itself plays the same. 1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
+        },
         {
           "version": "1.1.0",
           "api": "14.3",
@@ -144,16 +182,35 @@
       "name": "Keybind Manager",
       "author": "Ficus117",
       "owner": "Ficus117",
-      "description": "One table for every action: swing, dash, read, lift, grab... each with its own key or mouse button and its own controller button, your mods' keys too. One button can do several things by what Link faces. Shows which ones clash. On Android, a controller's extra buttons (Home, Back) can be used.",
+      "description": "Give each action its own key and button: swing, dash, talk, read, lift, grab and more, each set apart from the others.\n\n- One table with three columns: the action, its key or mouse button, its controller button. Open it from Options > Controls > Keybinds.\n- One button can do several things. Put swing, read, talk and lift together: Link does what fits what he faces, and swings when nothing does.\n- Two actions that clash are shown in red, with the name of the other one.\n- Save and quit and the pause menu are in the table too. Each can take several buttons held together.\n- Turbo has two lines, one to hold and one to turn on and off. Use either or both, on the keyboard, the mouse or a controller.\n- The keys of mods made to work with it are in the same table, such as Item Map and Checklist and Cheats.\n- A button tester shows what each button of your controller sends.\n- On Android, extra controller buttons such as Home and Back can be used.\n\nYour present buttons stay as they are until you change them.\n\nGOOD TO KNOW\n- It takes the place of Change buttons and Turbo key in Options > Controls. Turbo speed stays there.\n- Mouse buttons work on computers only, and not for moving, the pause menu or Save and quit.\n- Mods that do not work with it are not listed, and their keys are not checked.\n- Some controllers' back paddles only copy another button. No mod can tell the two apart; the button tester shows which yours do.",
       "website": "https://github.com/Ficus117/TriforgeKeybinder",
       "license": "MIT",
       "tags": [
+        "accessibility",
         "controller",
-        "controls"
+        "controls",
+        "keyboard",
+        "mouse"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.2/icon.png",
-      "screenshots": [],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-4.png"
+      ],
       "versions": [
+        {
+          "version": "0.4.3",
+          "api": "14.4",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/KeybindManager-0.4.3.tfmod",
+          "sha256": "e5b4f66331e846a3d295d21f91f5b446f894c93feee3a450301b56d0bb575ba4",
+          "size": 862930,
+          "date": "2026-12-26",
+          "changes": "0.4.3: for Triforge 1.0.4 (needed): changing the pause menu's key works again; Save and quit (L + R + Start + Select) reaches the game files and is in the table; the pause menu takes up to four inputs held together; Confirm and Back follow the buttons chosen for the menus; new lines for the turbo, one to hold and one to turn it on and off, on any key, mouse button or controller button. 0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
+        },
         {
           "version": "0.4.2",
           "api": "14.3",
