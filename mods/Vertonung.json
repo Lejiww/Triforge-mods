@@ -1,0 +1,28 @@
+{
+  "id": "Vertonung",
+  "name": "Vertonung",
+  "author": "Vollstrecker1981",
+  "owner": "Vollstrecker1981",
+  "description": "German AI voice-over for the text boxes. No audio is included: you generate it yourself, on your own PC, from your own game (Linux, Vulkan GPU; see the website). Deutsche KI-Vertonung der Textboxen; die Sprache erzeugst du selbst (Anleitung: Website und Content/ANLEITUNG.txt).",
+  "website": "https://github.com/Vollstrecker1981/triforge-vertonung",
+  "license": "MIT",
+  "tags": [
+    "audio",
+    "german",
+    "voice"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Vertonung-1.0.0/icon.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Vertonung-1.0.0/Vertonung-1.0.0.tfmod",
+      "sha256": "abe45016d0f11afc51f32f996132076c23bb55b216c673b08b6924e38c3c98b7",
+      "size": 8156748,
+      "date": "2026-12-25",
+      "changes": "First version: speaks the text boxes (German) with voices generated on your own PC (Qwen3-TTS, Vulkan)."
+    }
+  ]
+}
