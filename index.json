@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-26T17:48:36Z",
+  "updated": "2026-12-26T18:31:15Z",
   "mods": [
     {
       "id": "Cheats",
@@ -444,10 +444,20 @@
         "multiplayer",
         "randomizer"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.2/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.2/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.3/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.3/banner.png",
       "screenshots": [],
       "versions": [
+        {
+          "version": "2.0.3",
+          "api": "14.4",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.3/Randomizer-2.0.3.tfmod",
+          "sha256": "3fea24d73d48df9f0da4fe487c8aae8d7c75f8301da5e0a068888a2156815998",
+          "size": 1531066,
+          "date": "2026-12-26",
+          "changes": "2.0.3 (beta): the tracker keeps every way into a dungeon (asked by DrDiabetus).\n\n- With shuffled entrances, each door you find stays on the map: the dungeon's letters (TR for Turtle Rock) and which way in it is. Choose one and the others light up.\n- Caves you can walk through stay on the map too, even with nothing to find inside.\n- \"Where can I go?\" says which of these doors you can enter.\n\nNew in 2.0.2: the mountain is offered as a starting place only once you have helped the old man home, with or without the mirror.\n\nNew in 2.0.1: seeds start properly on every version of the game. A game file made before it with a European, French, German, Canadian or Japanese game is best started again.\n\nNew in 2.0: the randomizers of alttpr.com and Archipelago, both in Triforge."
+        },
         {
           "version": "2.0.2",
           "api": "14.3",
