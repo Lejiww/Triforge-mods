@@ -3,16 +3,35 @@
   "name": "Item Map and Checklist",
   "author": "Ficus117",
   "owner": "Ficus117",
-  "description": "Marks on the world map the heart pieces, heart containers, items and upgrades you can reach now, and ticks them off in a checklist.",
+  "description": "Shows on the world map the hearts, items and upgrades you can reach now, and keeps a checklist of all 78.\n\nON THE MAP\n- Marks in both worlds for what you can get with what Link has. A mark leaves once you have the thing, and new ones appear as your items open the way.\n- A small key at the corner counts what is in reach.\n- What you cannot reach yet stays hidden, so nothing is given away. You can show it in grey if you want the help.\n\nIN THE CHECKLIST (T, or a click of the left stick)\n- 24 heart pieces, 11 heart containers, 29 items and 14 upgrades, each with its place, and a tip for many of them.\n- Show locked items to see what each one still needs. Hide collected items to see only what is left.\n\nA card also tells you when something new comes in reach. Each kind of mark, the cards and the keys can be changed in Options > Mods.\n\nGOOD TO KNOW\n- For the original game. With the Randomizer, use its own tracker: this mod only knows the original places.\n- \"In reach\" follows the usual route without glitches. It does not check that you have the bombs or rupees a place asks for.\n- It only reads your game file and never changes your progress.",
+  "website": "https://github.com/Ficus117/LTTPItemChecklist",
   "license": "MIT",
   "tags": [
     "checklist",
+    "hearts",
+    "items",
     "map",
     "tracker"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.0/icon.png",
-  "screenshots": [],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-4.png"
+  ],
   "versions": [
+    {
+      "version": "1.1.1",
+      "api": "14.4",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/ItemMapChecklist-1.1.1.tfmod",
+      "sha256": "3b3cce569edd57aca36dd6c686d0d2c65c864c76cc7025d6e4e5f02f974a6225",
+      "size": 7271301,
+      "date": "2026-12-26",
+      "changes": "1.1.1: for Triforge 1.0.4 (needed): Move the HUD no longer takes the map's marks off their places; the key to the marks can be moved on its own.\n1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
+    },
     {
       "version": "1.1.0",
       "api": "14.3",

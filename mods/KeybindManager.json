@@ -3,16 +3,35 @@
   "name": "Keybind Manager",
   "author": "Ficus117",
   "owner": "Ficus117",
-  "description": "One table for every action: swing, dash, read, lift, grab... each with its own key or mouse button and its own controller button, your mods' keys too. One button can do several things by what Link faces. Shows which ones clash. On Android, a controller's extra buttons (Home, Back) can be used.",
+  "description": "Give each action its own key and button: swing, dash, talk, read, lift, grab and more, each set apart from the others.\n\n- One table with three columns: the action, its key or mouse button, its controller button. Open it from Options > Controls > Keybinds.\n- One button can do several things. Put swing, read, talk and lift together: Link does what fits what he faces, and swings when nothing does.\n- Two actions that clash are shown in red, with the name of the other one.\n- Save and quit and the pause menu are in the table too. Each can take several buttons held together.\n- Turbo has two lines, one to hold and one to turn on and off. Use either or both, on the keyboard, the mouse or a controller.\n- The keys of mods made to work with it are in the same table, such as Item Map and Checklist and Cheats.\n- A button tester shows what each button of your controller sends.\n- On Android, extra controller buttons such as Home and Back can be used.\n\nYour present buttons stay as they are until you change them.\n\nGOOD TO KNOW\n- It takes the place of Change buttons and Turbo key in Options > Controls. Turbo speed stays there.\n- Mouse buttons work on computers only, and not for moving, the pause menu or Save and quit.\n- Mods that do not work with it are not listed, and their keys are not checked.\n- Some controllers' back paddles only copy another button. No mod can tell the two apart; the button tester shows which yours do.",
   "website": "https://github.com/Ficus117/TriforgeKeybinder",
   "license": "MIT",
   "tags": [
+    "accessibility",
     "controller",
-    "controls"
+    "controls",
+    "keyboard",
+    "mouse"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.2/icon.png",
-  "screenshots": [],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/screenshot-4.png"
+  ],
   "versions": [
+    {
+      "version": "0.4.3",
+      "api": "14.4",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.3/KeybindManager-0.4.3.tfmod",
+      "sha256": "e5b4f66331e846a3d295d21f91f5b446f894c93feee3a450301b56d0bb575ba4",
+      "size": 862930,
+      "date": "2026-12-26",
+      "changes": "0.4.3: for Triforge 1.0.4 (needed): changing the pause menu's key works again; Save and quit (L + R + Start + Select) reaches the game files and is in the table; the pause menu takes up to four inputs held together; Confirm and Back follow the buttons chosen for the menus; new lines for the turbo, one to hold and one to turn it on and off, on any key, mouse button or controller button. 0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
+    },
     {
       "version": "0.4.2",
       "api": "14.3",
